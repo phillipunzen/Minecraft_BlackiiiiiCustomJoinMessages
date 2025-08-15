@@ -1,0 +1,16 @@
+# Prefix für alle Nachrichten
+prefix: "&8[&bBCJM&8] &r"
+
+# Nachricht wenn ein Spieler joint (nicht erster Join)
+# Platzhalter: %player%, %displayname%, %uuid%, %prefix%
+join-message: "%prefix%&a%player% &7hat den Server betreten."
+
+# Nachricht beim allerersten Join eines Spielers
+first-join-message: "%prefix%&a%player% &7betritt &6zum ersten Mal &7den Server!"
+
+# Nachricht beim Verlassen
+quit-message: "%prefix%&c%player% &7hat den Server verlassen."
+
+# Standard Quit Message von Minecraft deaktivieren?
+disable-default-quit: true
+

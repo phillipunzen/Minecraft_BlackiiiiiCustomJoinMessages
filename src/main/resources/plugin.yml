@@ -1,0 +1,13 @@
+name: BlackiiiiiCustomJoinMessages
+version: '${version}'
+main: de.phillipunzen.blackiiiiiCustomJoinMessages.BlackiiiiiCustomJoinMessages
+api-version: '1.21'
+commands:
+  bcjm:
+    description: Verwaltet Blackiiiii Custom Join Messages
+    usage: /bcjm reload
+    permission: bcjm.reload
+permissions:
+  bcjm.reload:
+    description: Erlaubt das Neuladen der Config von BCJM
+    default: op
